@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 168" role="img" aria-labelledby="title">
+<title id="title">VijayVerse — project notebook of Vijayasankar G</title>
+<rect width="960" height="168" rx="12" fill="#162c30"/>
+<path d="M40 125H920" stroke="#476366"/>
+<text x="40" y="93" fill="#fff6de" font-family="Georgia,serif" font-size="72">VijayVerse</text>
+<text x="43" y="149" fill="#b7d0cb" font-family="monospace" font-size="15" letter-spacing="2">PROJECT NOTEBOOK  /  CHENNAI</text>
+<g transform="translate(645 21)" fill="none" stroke="#4c7070" stroke-width="1.4">
+<path d="M0 0H260V88H0ZM0 22H260M0 44H260M0 66H260M52 0V88M104 0V88M156 0V88M208 0V88"/>
+<g fill="#9acbc0" stroke="none"><rect x="4" y="4" width="44" height="14" rx="3"/><rect x="56" y="48" width="44" height="14" rx="3"/><rect x="108" y="26" width="44" height="14" rx="3"/><rect x="212" y="70" width="44" height="14" rx="3"/></g>
+<rect x="160" y="26" width="44" height="14" rx="3" fill="#f3ac70" stroke="none"><animate attributeName="y" values="26;26;48;48" keyTimes="0;0.35;0.65;1" dur="2.2s" fill="freeze"/></rect>
+</g></svg>
